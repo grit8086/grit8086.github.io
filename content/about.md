@@ -19,6 +19,7 @@ If you somehow found yourself here, welcome! Feel free to look around.
 # speaking engagements
 - **HackTheBox Meetup** — How to Get Started in Cybersecurity  
 - **TenguCon** — Phishing and Social Engineering in the Wild
+- **ROOTCON 20: Red Teaming Village** — Introduction to Anti-analysis Techniques
 
 # certifications/trainings
 - HackTheBox: Certified Penetration Testing Specialist  
@@ -62,3 +63,6 @@ I didn’t get here on my own. Everything I’ve learned so far is the result of
 * @red.wind
 * @sysgerm
 * @3lle
+
+# flag
+* **RTV{1_4M_Th3_Su5p3c7}**

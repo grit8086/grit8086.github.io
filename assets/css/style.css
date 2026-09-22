@@ -604,31 +604,6 @@ body::after {
 }
 
 /* =========================
-   Glow
-   (chrome/accents only: banner, nav,
-   heading markers — never body text or code)
-========================= */
-.ascii {
-  text-shadow:
-    0 0 6px rgba(255, 0, 0, 0.6),
-    0 0 16px rgba(255, 0, 0, 0.3);
-}
-
-h1::before,
-h2::before,
-h3::before,
-h4::before,
-h5::before,
-h6::before {
-  text-shadow: 0 0 6px currentColor;
-}
-
-#menu a:hover,
-#menu a.active {
-  text-shadow: 0 0 6px rgba(187, 0, 0, 0.7);
-}
-
-/* =========================
    Footer
 ========================= */
 footer {

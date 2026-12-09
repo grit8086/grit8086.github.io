@@ -494,7 +494,7 @@ th {
 }
 
 .blog-item::before {
-  content: "»";
+  content: "·";
   color: var(--fg);
   position: absolute;
   left: 0;

@@ -1,5 +1,5 @@
 +++
-title = "Computer Architecture for Reverse Engineers and Malware Developers"
+title = "Computer Architecture Notes for Reverse Engineers and Malware Developers"
 date = 2026-08-03T00:00:00+08:00
 description = "A silly journey to memory, registers, and the call stack, for reverse engineers and malware developers."
 tags = ["computer-architecture"]

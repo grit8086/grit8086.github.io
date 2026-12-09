@@ -1,5 +1,5 @@
 +++
-title = "x86-64 Assembly, Condensed: Easy Notes & References for Learning Assembly"
+title = "x86-64 Assembly Notes"
 date = 2026-07-25T00:00:00+08:00
 description = "Beginner-friendly notes and references covering the fundamentals of x86-64 assembly."
 +++

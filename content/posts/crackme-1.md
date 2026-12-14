@@ -3,7 +3,7 @@ title = "Finding a Serial Key in a Binary and Patching It"
 date = 2026-03-03
 draft = false
 tags = ["reversing"]
-description = "Analyzing a simple crackme to recover the serial key and patch the binary to always show success."
+description = "Binary Patching: Finding and Modifying a Serial Key"
 +++
 
 # Finding a Serial Key in a Binary and Patching It

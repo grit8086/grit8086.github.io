@@ -1,5 +1,5 @@
 +++
-title = "Unauthenticated Indirect Object Reference in the Department of Defense"
+title = "IDOR in the Department of Defense"
 date = 2026-03-24
 draft = false
 tags = ["web"]

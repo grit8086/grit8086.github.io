@@ -1,5 +1,5 @@
 +++
-title = "Finding a Serial Key in a Binary and Patching It"
+title = "Binary Patching: Finding and Modifying a Serial Key"
 date = 2026-03-03
 draft = false
 tags = ["reversing"]

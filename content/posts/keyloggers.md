@@ -1,5 +1,5 @@
 +++
-title = 'Writing a program that monitor keystrokes'
+title = 'Building a Keylogger'
 date = 2026-01-19
 description = "Exploring and building keyloggers to understand how keystroke monitoring is implemented."
 tags = ["malware"]

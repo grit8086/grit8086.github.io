@@ -1,5 +1,5 @@
 +++
-title = 'SYBAU: You Are Not Tracking Anyone With an IP Address'
+title = 'SYBAU: IP Addresses Don't Track People'
 date = 2025-12-18
 description = "Why an IP address is not a tracking mechanism, not an identity, and not the stupid flex skids think it is."
 tags = ["networking"]

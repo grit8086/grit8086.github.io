@@ -1,5 +1,5 @@
 +++
-title = "Arcana: Curated List of Useful Offensive Tradecraft Resources"
+title = "Arcana: Offensive Tradecraft Resources"
 description = "a curated collection of offensive tradecraft, reverse engineering, and vulnerability research resources."
 date = 2026-07-25T14:00:00+08:00
 draft = false
